@@ -1,0 +1,25 @@
+{
+  "name": "nova-breaker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Nova Breaker – a neon brick breaker built with Phaser 4 and TypeScript",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "check:levels": "tsx scripts/check-levels.ts",
+    "build:single": "tsc --noEmit && vite build --config vite.single.config.ts"
+  },
+  "dependencies": {
+    "phaser": "^4.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
